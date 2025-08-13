@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我们的合影 - 25届12班驻文庙大使馆</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#333333',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-balance {
+                text-wrap: balance;
+            }
+            .transition-custom {
+                transition: all 0.3s ease;
+            }
+            .img-container {
+                overflow: hidden;
+                border-radius: 2px;
+                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            }
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800 min-h-screen">
+    <!-- 导航栏 -->
+    <header class="w-full bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-between items-center py-4">
+                <!-- 左侧标题 -->
+                <div class="text-lg md:text-xl font-medium text-gray-900">
+                    25届12班驻文庙大使馆
+                </div>
+                
+                <!-- 桌面端导航按钮 -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-gray-900 transition-custom">首页</a>
+                    <a href="notice.html" class="text-gray-700 hover:text-gray-900 transition-custom">公告</a>
+                    <a href="photo.html" class="text-gray-700 hover:text-gray-900 transition-custom">合影</a>
+                    <a href="https://www.wjx.cn/vm/YrtZE3J.aspx# " class="text-gray-700 hover:text-gray-900 transition-custom">问卷反馈</a>
+                </nav>
+                
+                <!-- 移动端菜单按钮 -->
+                <button id="menuBtn" class="md:hidden text-gray-700 focus:outline-none">
+                    <i class="fa fa-bars text-xl"></i>
+                </button>
+            </div>
+            
+            <!-- 移动端折叠菜单 -->
+            <div id="mobileMenu" class="md:hidden hidden pb-4">
+                <div class="flex flex-col space-y-3">
+                    <a href="index.html" class="text-gray-700 hover:text-gray-900 transition-custom py-2">首页</a>
+                    <a href="notice.html" class="text-gray-700 hover:text-gray-900 transition-custom py-2">公告</a>
+                    <a href="photo.html" class="text-gray-700 hover:text-gray-900 transition-custom py-2">合影</a>
+                    <a href="https://www.wjx.cn/vm/YrtZE3J.aspx# " class="text-gray-700 hover:text-gray-900 transition-custom py-2">问卷反馈</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主要内容 -->
+    <main class="container mx-auto px-6 py-12 md:py-20 max-w-4xl">
+        <!-- 说明文字 -->
+        <p class="text-center text-gray-500 mb-4">记录我们共同的回忆...</p>
+        
+        <!-- 标题 -->
+        <h1 class="text-3xl md:text-4xl font-light mb-12 text-center text-gray-900">
+            我们的合影
+        </h1>
+        
+        <!-- 图片内容 -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- 第一张图片 -->
+            <div class="img-container">
+                <img src="1.jpg" alt="" class="w-full h-auto object-cover transition-custom hover:scale-105">
+            </div>
+            
+            <!-- 第二张图片 -->
+            <div class="img-container">
+                <img src="2.jpg" alt="" class="w-full h-auto object-cover transition-custom hover:scale-105">
+            </div>
+
+        </div>
+        
+        <!-- 图片说明 -->
+        <p class="text-center text-gray-500 mt-12 text-sm">
+            更多合影将在活动后陆续更新...
+        </p>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="mt-24 py-8 border-t border-gray-200">
+        <div class="container mx-auto px-6 text-center text-gray-500 text-sm">
+            <p>© 2025 25届12班驻文庙大使馆</p>
+        </div>
+    </footer>
+
+    <script>
+        // 移动端菜单切换功能
+        document.getElementById('menuBtn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
